@@ -6,7 +6,7 @@ Terraform module that creates an Azure resource group and a storage account in t
 
 ```hcl
 module "resource_group_storage" {
-  source = "github.com/late-exairu/terraform-azurerm-resource_group_storage"
+  source = "late-exairu/resource_group_storage/azurerm"
 
   resource_group_name             = "example-rg"
   location                        = "East US"
