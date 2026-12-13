@@ -12,7 +12,8 @@ provider "azurerm" {
 }
 
 module "resource_group_storage" {
-  source = "github.com/late-exairu/terraform-azurerm-resource_group_storage"
+  source  = "late-exairu/resource_group_storage/azurerm"
+  version = "1.0.1"
 
   resource_group_name              = "example-rg"
   location                         = "Denmark East"
